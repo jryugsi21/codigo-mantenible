@@ -1,0 +1,17 @@
+{
+  "name": "semana1-codigo-mantenible",
+  "version": "1.0.0",
+  "description": "Ejemplo académico de identificación y refactorización de código sucio en JavaScript.",
+  "main": "src/refactorizado/app.js",
+  "type": "commonjs",
+  "scripts": {
+    "bad": "node src/sucio/gestionPedidos.js",
+    "start": "node src/refactorizado/app.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Jorge Rafael Yugsi Yugsi",
+  "license": "MIT"
+}
