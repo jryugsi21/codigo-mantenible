@@ -1,0 +1,26 @@
+
+> semana1-codigo-mantenible@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: calcula descuento premium e impuesto correctamente
+ok 1 - calcula descuento premium e impuesto correctamente
+  ---
+  duration_ms: 1.878894
+  type: 'test'
+  ...
+# Subtest: rechaza un pedido sin productos
+ok 2 - rechaza un pedido sin productos
+  ---
+  duration_ms: 1.433115
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 139.183797
